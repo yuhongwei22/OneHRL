@@ -1,0 +1,41 @@
+{
+  "dataset": "M3FD",
+  "model": "OneHRL",
+  "pipeline": "OneHRLPipeline",
+  "pre_fusion_module": "FeatureFusionBlock",
+  "checkpoint": "checkpoints/M3FD/OneHRL",
+  "weight_sha256": {
+    "fusion_block/diffusion_pytorch_model.safetensors": "24fe7c91b9086107196e260c50b1e00c3e2fcacf0f9282bf71703b0beb31b3df",
+    "transformer/diffusion_pytorch_model.safetensors": "5f0e55c633e3069adae04ffdcab1b040f267e57ec9a8531755b78e4f61acf0cb",
+    "vae/diffusion_pytorch_model.safetensors": "ab1b61103959913d6c7e628cf793dbb2ca4726a40a3b3ae206c52b8e75bf6f08"
+  },
+  "command": [
+    "python",
+    "infer.py",
+    "--dataset",
+    "m3fd",
+    "--vis",
+    "demo/M3FD/input/vis",
+    "--ir",
+    "demo/M3FD/input/ir",
+    "--output-dir",
+    "demo/M3FD/output",
+    "--device",
+    "cuda:1"
+  ],
+  "device": "cuda:1",
+  "gpu": "NVIDIA A800 80GB PCIe",
+  "dtype": "float32",
+  "python_version": "3.10.14",
+  "torch_version": "2.5.0+cu121",
+  "offline_model_loading": true,
+  "output_size": [
+    1024,
+    768
+  ],
+  "input_pairs": 20,
+  "outputs_written": 20,
+  "started_at_utc": "2026-10-09T14:29:02.717269+00:00",
+  "finished_at_utc": "2026-10-09T14:29:42.284629+00:00",
+  "status": "success"
+}

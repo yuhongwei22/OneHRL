@@ -1,0 +1,17 @@
+{
+  "_class_name": "FeatureFusionBlock",
+  "_diffusers_version": "0.35.1",
+  "attention_head_dim": 128,
+  "axes_dims_rope": [
+    16,
+    56,
+    56
+  ],
+  "guidance_embeds": false,
+  "in_channels": 64,
+  "num_attention_heads": 8,
+  "num_layers": 2,
+  "out_channels": 16,
+  "patch_size": 2,
+  "task_embeddings": null
+}

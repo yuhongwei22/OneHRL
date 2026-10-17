@@ -1,0 +1,41 @@
+{
+  "dataset": "MSRS",
+  "model": "OneHRL",
+  "pipeline": "OneHRLPipeline",
+  "pre_fusion_module": "FeatureFusionBlock",
+  "checkpoint": "checkpoints/MSRS/OneHRL",
+  "weight_sha256": {
+    "fusion_block/diffusion_pytorch_model.safetensors": "642970d7ee4d2903d4af51832dd8023069c2f83c81687a3fcd9a621567f5fcf2",
+    "transformer/diffusion_pytorch_model.safetensors": "3732fe0f15175c2bd1a9cf4822bb16125e6e860de11ce0b4bc4a2a7c5689125f",
+    "vae/diffusion_pytorch_model.safetensors": "ab1b61103959913d6c7e628cf793dbb2ca4726a40a3b3ae206c52b8e75bf6f08"
+  },
+  "command": [
+    "python",
+    "infer.py",
+    "--dataset",
+    "msrs",
+    "--vis",
+    "demo/MSRS/input/vis",
+    "--ir",
+    "demo/MSRS/input/ir",
+    "--output-dir",
+    "demo/MSRS/output",
+    "--device",
+    "cuda:0"
+  ],
+  "device": "cuda:0",
+  "gpu": "NVIDIA A800 80GB PCIe",
+  "dtype": "float32",
+  "python_version": "3.10.14",
+  "torch_version": "2.5.0+cu121",
+  "offline_model_loading": true,
+  "output_size": [
+    640,
+    480
+  ],
+  "input_pairs": 20,
+  "outputs_written": 20,
+  "started_at_utc": "2026-10-09T14:29:02.717249+00:00",
+  "finished_at_utc": "2026-10-09T14:29:31.537504+00:00",
+  "status": "success"
+}

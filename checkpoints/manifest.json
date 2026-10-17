@@ -1,0 +1,138 @@
+{
+  "format": "diffusers",
+  "stage": "final_rl",
+  "weights_dtype": "float32",
+  "files": [
+    {
+      "path": "checkpoints/MSRS/OneHRL/fusion_block/config.json",
+      "source": "Onestep/pipelines/MSRS/rl/ADiff-Fusion/fusion_block/config.json",
+      "size_bytes": 319,
+      "sha256": "8e67b365aaa948699f4557277e5bcbc80f61df71fa5b6f955aaa394eb66ada7c",
+      "source_sha256": "8e67b365aaa948699f4557277e5bcbc80f61df71fa5b6f955aaa394eb66ada7c",
+      "source_size_bytes": 319
+    },
+    {
+      "path": "checkpoints/MSRS/OneHRL/fusion_block/diffusion_pytorch_model.safetensors",
+      "source": "Onestep/pipelines/MSRS/rl/ADiff-Fusion/fusion_block/diffusion_pytorch_model.safetensors",
+      "size_bytes": 210675744,
+      "sha256": "642970d7ee4d2903d4af51832dd8023069c2f83c81687a3fcd9a621567f5fcf2",
+      "source_sha256": "642970d7ee4d2903d4af51832dd8023069c2f83c81687a3fcd9a621567f5fcf2",
+      "source_size_bytes": 210675744
+    },
+    {
+      "path": "checkpoints/MSRS/OneHRL/model_index.json",
+      "source": "Onestep/pipelines/MSRS/rl/ADiff-Fusion/model_index.json",
+      "size_bytes": 348,
+      "sha256": "a0742f241f2ac7ff8277b33561b4ef008ca27ad12ca07b80d0a80c9e0e34a043",
+      "source_sha256": "56b774c1db538efb985da487b73fdad9a1e00be8943dbaf4e252502a9fe4fb62",
+      "source_size_bytes": 356
+    },
+    {
+      "path": "checkpoints/MSRS/OneHRL/scheduler/scheduler_config.json",
+      "source": "Onestep/pipelines/MSRS/rl/ADiff-Fusion/scheduler/scheduler_config.json",
+      "size_bytes": 480,
+      "sha256": "2c915b91ca303c0b2644abf9197b64050f61761d79faa4ef92c77ce85266cfa1",
+      "source_sha256": "2c915b91ca303c0b2644abf9197b64050f61761d79faa4ef92c77ce85266cfa1",
+      "source_size_bytes": 480
+    },
+    {
+      "path": "checkpoints/MSRS/OneHRL/transformer/config.json",
+      "source": "Onestep/pipelines/MSRS/rl/ADiff-Fusion/transformer/config.json",
+      "size_bytes": 252,
+      "sha256": "6830b44d339cdfcdb732cd2e95906ce33e5b3d1395a5ba2c9d469300e3275fb9",
+      "source_sha256": "a83eab31291150f294df8d7debd0621f8d9e5f95483229d7a9a4c50387d2587a",
+      "source_size_bytes": 255
+    },
+    {
+      "path": "checkpoints/MSRS/OneHRL/transformer/diffusion_pytorch_model.safetensors",
+      "source": "Onestep/pipelines/MSRS/rl/ADiff-Fusion/transformer/diffusion_pytorch_model.safetensors",
+      "size_bytes": 652260280,
+      "sha256": "3732fe0f15175c2bd1a9cf4822bb16125e6e860de11ce0b4bc4a2a7c5689125f",
+      "source_sha256": "3732fe0f15175c2bd1a9cf4822bb16125e6e860de11ce0b4bc4a2a7c5689125f",
+      "source_size_bytes": 652260280
+    },
+    {
+      "path": "checkpoints/MSRS/OneHRL/vae/config.json",
+      "source": "Onestep/pipelines/MSRS/rl/ADiff-Fusion/vae/config.json",
+      "size_bytes": 768,
+      "sha256": "0702179ec4764dd34c9db9bb15e5e7b96e988a26ff302b145203fde72393e80d",
+      "source_sha256": "0702179ec4764dd34c9db9bb15e5e7b96e988a26ff302b145203fde72393e80d",
+      "source_size_bytes": 768
+    },
+    {
+      "path": "checkpoints/MSRS/OneHRL/vae/diffusion_pytorch_model.safetensors",
+      "source": "Onestep/pipelines/MSRS/rl/ADiff-Fusion/vae/diffusion_pytorch_model.safetensors",
+      "size_bytes": 507591892,
+      "sha256": "ab1b61103959913d6c7e628cf793dbb2ca4726a40a3b3ae206c52b8e75bf6f08",
+      "source_sha256": "ab1b61103959913d6c7e628cf793dbb2ca4726a40a3b3ae206c52b8e75bf6f08",
+      "source_size_bytes": 507591892
+    },
+    {
+      "path": "checkpoints/M3FD/OneHRL/fusion_block/config.json",
+      "source": "Onestep/pipelines/M3FD/rl/ADiff-Fusion/fusion_block/config.json",
+      "size_bytes": 319,
+      "sha256": "8e67b365aaa948699f4557277e5bcbc80f61df71fa5b6f955aaa394eb66ada7c",
+      "source_sha256": "8e67b365aaa948699f4557277e5bcbc80f61df71fa5b6f955aaa394eb66ada7c",
+      "source_size_bytes": 319
+    },
+    {
+      "path": "checkpoints/M3FD/OneHRL/fusion_block/diffusion_pytorch_model.safetensors",
+      "source": "Onestep/pipelines/M3FD/rl/ADiff-Fusion/fusion_block/diffusion_pytorch_model.safetensors",
+      "size_bytes": 210675744,
+      "sha256": "24fe7c91b9086107196e260c50b1e00c3e2fcacf0f9282bf71703b0beb31b3df",
+      "source_sha256": "24fe7c91b9086107196e260c50b1e00c3e2fcacf0f9282bf71703b0beb31b3df",
+      "source_size_bytes": 210675744
+    },
+    {
+      "path": "checkpoints/M3FD/OneHRL/model_index.json",
+      "source": "Onestep/pipelines/M3FD/rl/ADiff-Fusion/model_index.json",
+      "size_bytes": 348,
+      "sha256": "a0742f241f2ac7ff8277b33561b4ef008ca27ad12ca07b80d0a80c9e0e34a043",
+      "source_sha256": "56b774c1db538efb985da487b73fdad9a1e00be8943dbaf4e252502a9fe4fb62",
+      "source_size_bytes": 356
+    },
+    {
+      "path": "checkpoints/M3FD/OneHRL/scheduler/scheduler_config.json",
+      "source": "Onestep/pipelines/M3FD/rl/ADiff-Fusion/scheduler/scheduler_config.json",
+      "size_bytes": 480,
+      "sha256": "2c915b91ca303c0b2644abf9197b64050f61761d79faa4ef92c77ce85266cfa1",
+      "source_sha256": "2c915b91ca303c0b2644abf9197b64050f61761d79faa4ef92c77ce85266cfa1",
+      "source_size_bytes": 480
+    },
+    {
+      "path": "checkpoints/M3FD/OneHRL/transformer/config.json",
+      "source": "Onestep/pipelines/M3FD/rl/ADiff-Fusion/transformer/config.json",
+      "size_bytes": 252,
+      "sha256": "6830b44d339cdfcdb732cd2e95906ce33e5b3d1395a5ba2c9d469300e3275fb9",
+      "source_sha256": "a83eab31291150f294df8d7debd0621f8d9e5f95483229d7a9a4c50387d2587a",
+      "source_size_bytes": 255
+    },
+    {
+      "path": "checkpoints/M3FD/OneHRL/transformer/diffusion_pytorch_model.safetensors",
+      "source": "Onestep/pipelines/M3FD/rl/ADiff-Fusion/transformer/diffusion_pytorch_model.safetensors",
+      "size_bytes": 652260280,
+      "sha256": "5f0e55c633e3069adae04ffdcab1b040f267e57ec9a8531755b78e4f61acf0cb",
+      "source_sha256": "5f0e55c633e3069adae04ffdcab1b040f267e57ec9a8531755b78e4f61acf0cb",
+      "source_size_bytes": 652260280
+    },
+    {
+      "path": "checkpoints/M3FD/OneHRL/vae/config.json",
+      "source": "Onestep/pipelines/M3FD/rl/ADiff-Fusion/vae/config.json",
+      "size_bytes": 768,
+      "sha256": "0702179ec4764dd34c9db9bb15e5e7b96e988a26ff302b145203fde72393e80d",
+      "source_sha256": "0702179ec4764dd34c9db9bb15e5e7b96e988a26ff302b145203fde72393e80d",
+      "source_size_bytes": 768
+    },
+    {
+      "path": "checkpoints/M3FD/OneHRL/vae/diffusion_pytorch_model.safetensors",
+      "source": "Onestep/pipelines/M3FD/rl/ADiff-Fusion/vae/diffusion_pytorch_model.safetensors",
+      "size_bytes": 507591892,
+      "sha256": "ab1b61103959913d6c7e628cf793dbb2ca4726a40a3b3ae206c52b8e75bf6f08",
+      "source_sha256": "ab1b61103959913d6c7e628cf793dbb2ca4726a40a3b3ae206c52b8e75bf6f08",
+      "source_size_bytes": 507591892
+    }
+  ],
+  "model_name": "OneHRL",
+  "pipeline_class": "OneHRLPipeline",
+  "feature_fusion_class": "FeatureFusionBlock"
+}

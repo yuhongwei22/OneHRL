@@ -1,0 +1,20 @@
+{
+  "_class_name": "OneHRLPipeline",
+  "_diffusers_version": "0.35.1",
+  "fusion_block": [
+    "models.feature_fusion",
+    "FeatureFusionBlock"
+  ],
+  "scheduler": [
+    "diffusers",
+    "FlowMatchEulerDiscreteScheduler"
+  ],
+  "transformer": [
+    "models.onehrl",
+    "OneHRL"
+  ],
+  "vae": [
+    "diffusers",
+    "AutoencoderKLQwenImage"
+  ]
+}

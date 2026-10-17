@@ -1,0 +1,619 @@
+{
+  "dataset": "MSRS",
+  "model": "OneHRL",
+  "checkpoint": "checkpoints/MSRS/OneHRL",
+  "case_count": 20,
+  "source_subset": "MSRS test",
+  "selection": "10 filenames from each D/N group, alternated; selection seed 42",
+  "vis_level_counts": {
+    "0": 4,
+    "1": 8,
+    "2": 8
+  },
+  "ir_level_counts": {
+    "0": 4,
+    "1": 10,
+    "2": 6
+  },
+  "randomness": "Set Python/NumPy seeds per case; apply listed VIS operations first, then IR operations.",
+  "cases": [
+    {
+      "case_id": "01",
+      "source_filename": "01539D.png",
+      "source_size": [
+        640,
+        480
+      ],
+      "source_vis_sha256": "66e487d2c61f943ab698227261860ba6e1943b097d38b62001f164d24ce6c8f4",
+      "source_ir_sha256": "23ad4d45571042d337138d099eaa07895a0b71aa9740dadcc9490a7d7a2c679a",
+      "seed": 42,
+      "vis_level": 0,
+      "ir_level": 0,
+      "vis_degradations": [],
+      "ir_degradations": [],
+      "vis_input": "input/vis/01_v0_i0_01539D.png",
+      "ir_input": "input/ir/01_v0_i0_01539D.png",
+      "output": "output/01_v0_i0_01539D.png",
+      "vis_input_sha256": "5839f14687b5c8737202b3d5691d2ed6a0f2c49a1deff490c56d90e9e60e1dff",
+      "ir_input_sha256": "a6ad5c76d5481e72f4d8e24dd20c843ab001651eb09f2610759f806b25170451",
+      "filename_group": "D",
+      "output_sha256": "2bab206decc38a39305c48b4283b23e8f5f592ebcae5cb3a0d3930ccb9c080f1",
+      "output_size": [
+        640,
+        480
+      ]
+    },
+    {
+      "case_id": "02",
+      "source_filename": "00726N.png",
+      "source_size": [
+        640,
+        480
+      ],
+      "source_vis_sha256": "40fad0f507e59be3a5aae36e1839cd6ec7d960cb30e1592b827fe075420da8b5",
+      "source_ir_sha256": "12cbbf64e58a8aa636de8a5b4a2140b0327717e6a34a8413b442c66c22f03247",
+      "seed": 43,
+      "vis_level": 1,
+      "ir_level": 0,
+      "vis_degradations": [
+        "blur2"
+      ],
+      "ir_degradations": [],
+      "vis_input": "input/vis/02_v1_i0_00726N.png",
+      "ir_input": "input/ir/02_v1_i0_00726N.png",
+      "output": "output/02_v1_i0_00726N.png",
+      "vis_input_sha256": "73970961d2611e649149b635cefc6f11f5695a7d3ccb1c0d55d174d59d326667",
+      "ir_input_sha256": "6ef965097a9a1b97f5d86ea0a39b69a087943771c37840faac866d15b902e629",
+      "filename_group": "N",
+      "output_sha256": "919e12765bd4597e82cfa4f3359a4e4e4fc4ae40673ef5c0e4f2f81487ec378b",
+      "output_size": [
+        640,
+        480
+      ]
+    },
+    {
+      "case_id": "03",
+      "source_filename": "00200D.png",
+      "source_size": [
+        640,
+        480
+      ],
+      "source_vis_sha256": "bd714cfc70269cdc3c0f17a52167cb33a171d6ede42e98f587b753a89141e5ab",
+      "source_ir_sha256": "d5c456c4747e03d5af22bb25573462f5a4f44703b847555323b9fdf1f1823bc9",
+      "seed": 44,
+      "vis_level": 0,
+      "ir_level": 1,
+      "vis_degradations": [],
+      "ir_degradations": [
+        "noise"
+      ],
+      "vis_input": "input/vis/03_v0_i1_00200D.png",
+      "ir_input": "input/ir/03_v0_i1_00200D.png",
+      "output": "output/03_v0_i1_00200D.png",
+      "vis_input_sha256": "54d70ed6baa48a8d5a5cff1d88f52dea69eee27f6ce2dcb2548b71a7cd81c88c",
+      "ir_input_sha256": "ba9b812f862175e4dc6d4e64993938228d9c1d783f8ee6d60f774732fc289ffe",
+      "filename_group": "D",
+      "output_sha256": "ba63ac7396ecd726f31c1f8b976a941a703619da32bb9c779ec3be779e662b1a",
+      "output_size": [
+        640,
+        480
+      ]
+    },
+    {
+      "case_id": "04",
+      "source_filename": "01254N.png",
+      "source_size": [
+        640,
+        480
+      ],
+      "source_vis_sha256": "a71185abbbf2c0fd89f665a3fd2eb8a5e5502ccc81ba69a0d0fb1771b426314f",
+      "source_ir_sha256": "4ddb61eae3278f992d8f0087fe60e34c54ef95c404e76ff0cfd9cb32d72bbb75",
+      "seed": 45,
+      "vis_level": 1,
+      "ir_level": 1,
+      "vis_degradations": [
+        "blur4"
+      ],
+      "ir_degradations": [
+        "noise"
+      ],
+      "vis_input": "input/vis/04_v1_i1_01254N.png",
+      "ir_input": "input/ir/04_v1_i1_01254N.png",
+      "output": "output/04_v1_i1_01254N.png",
+      "vis_input_sha256": "8e4c913cb19e12e88b0a67304d5b95ea6023c762f95f42fcec83e4bcc500fe35",
+      "ir_input_sha256": "10367c621642b3ebd732dddbf0b53a3c79fdfe3f9b05c7b35268349a058f4f0a",
+      "filename_group": "N",
+      "output_sha256": "3a2cc0978caace546124bbe56e7bec9c835b4657506d8f2cdd9368f2fbb5a298",
+      "output_size": [
+        640,
+        480
+      ]
+    },
+    {
+      "case_id": "05",
+      "source_filename": "00103D.png",
+      "source_size": [
+        640,
+        480
+      ],
+      "source_vis_sha256": "9f6adb53402292fc0e82752db485a697942b01106d45e6aea170db75140ee8e4",
+      "source_ir_sha256": "3c78cc8d317c50cba6dea04b47883db63fa8fa9d3c7f7966e80ed6945502952a",
+      "seed": 46,
+      "vis_level": 1,
+      "ir_level": 1,
+      "vis_degradations": [
+        "noise"
+      ],
+      "ir_degradations": [
+        "stripe_noise"
+      ],
+      "vis_input": "input/vis/05_v1_i1_00103D.png",
+      "ir_input": "input/ir/05_v1_i1_00103D.png",
+      "output": "output/05_v1_i1_00103D.png",
+      "vis_input_sha256": "563781ccfc8f378687220d82f8af16b5eeb25c59dcc630a377fa931c43b149bb",
+      "ir_input_sha256": "31b85e3be12e081344056a08deeadba25ccd98f054c052d4715971af91554a3c",
+      "filename_group": "D",
+      "output_sha256": "179268e1fadab5f948e29455320d6a2d7f005dee1d94807f29cc5067e5629b5b",
+      "output_size": [
+        640,
+        480
+      ]
+    },
+    {
+      "case_id": "06",
+      "source_filename": "01078N.png",
+      "source_size": [
+        640,
+        480
+      ],
+      "source_vis_sha256": "37385a9a28cd24a8bb7413b3ab5d2431e5280194a57b1d9494a9bc9b41cc1c40",
+      "source_ir_sha256": "85cd83409d70ed2bd4c7c1a24691e17c433b01b3dcc5928ff2230c1369ebce15",
+      "seed": 47,
+      "vis_level": 1,
+      "ir_level": 1,
+      "vis_degradations": [
+        "haze"
+      ],
+      "ir_degradations": [
+        "noise"
+      ],
+      "vis_input": "input/vis/06_v1_i1_01078N.png",
+      "ir_input": "input/ir/06_v1_i1_01078N.png",
+      "output": "output/06_v1_i1_01078N.png",
+      "vis_input_sha256": "0b4fd685c418b9d7e51f449a77750f45b6f9fddf4b4e00fab9fd06f7d9ca1576",
+      "ir_input_sha256": "aa0a5ca6d64807fcc606ad5edd86126d311f428a64182b1eebefdad65f992262",
+      "filename_group": "N",
+      "output_sha256": "e39e7eb78ac1e14097c43922396db9119eb8879d23dbe6b2b4ea44f48cfe878c",
+      "output_size": [
+        640,
+        480
+      ]
+    },
+    {
+      "case_id": "07",
+      "source_filename": "00392D.png",
+      "source_size": [
+        640,
+        480
+      ],
+      "source_vis_sha256": "e19362d8039478719d90009b20ec095a989754ae5467efc7b27196c74a391d3a",
+      "source_ir_sha256": "608e76135aee0a48ff82bca0d1267765f38b0ceb663928f0e8c2202c5deb2fa9",
+      "seed": 48,
+      "vis_level": 1,
+      "ir_level": 1,
+      "vis_degradations": [
+        "rain"
+      ],
+      "ir_degradations": [
+        "stripe_noise"
+      ],
+      "vis_input": "input/vis/07_v1_i1_00392D.png",
+      "ir_input": "input/ir/07_v1_i1_00392D.png",
+      "output": "output/07_v1_i1_00392D.png",
+      "vis_input_sha256": "1eaf50454c8b4d449af18f3a72cee7e6bedc8a4a120c2f8ad7783652f510325b",
+      "ir_input_sha256": "e1ada16cc72151636a677632ed849d410a0abf5ac6cd11de57b6f3fb66827553",
+      "filename_group": "D",
+      "output_sha256": "a7fe3cde62280197c8e082392c0fcee68c0e6d5283b5834abbd2f54fb9d2479a",
+      "output_size": [
+        640,
+        480
+      ]
+    },
+    {
+      "case_id": "08",
+      "source_filename": "00036N.png",
+      "source_size": [
+        640,
+        480
+      ],
+      "source_vis_sha256": "3668f93d80882673209f29f23b5213f5cb23b5d79f3137535fe4a248e358f35d",
+      "source_ir_sha256": "35e70bef9daf1d560bb8283058ff21cf5253cc7d6f5fd2ea4fe2ce2ec752bcf2",
+      "seed": 49,
+      "vis_level": 1,
+      "ir_level": 1,
+      "vis_degradations": [
+        "blur2"
+      ],
+      "ir_degradations": [
+        "stripe_noise"
+      ],
+      "vis_input": "input/vis/08_v1_i1_00036N.png",
+      "ir_input": "input/ir/08_v1_i1_00036N.png",
+      "output": "output/08_v1_i1_00036N.png",
+      "vis_input_sha256": "4b0b223e3e3284456c0eab5cd36e3021455853a9121fd85937771110975a885a",
+      "ir_input_sha256": "3d5530ef4610122ba925303f8a70014df817306bf70642986dfc9080c30ecb65",
+      "filename_group": "N",
+      "output_sha256": "9a55361f36aa68fcde8cab3d767850b79678beccb221637372910f9cc990ec06",
+      "output_size": [
+        640,
+        480
+      ]
+    },
+    {
+      "case_id": "09",
+      "source_filename": "00357D.png",
+      "source_size": [
+        640,
+        480
+      ],
+      "source_vis_sha256": "2d14b041057ec5a0e3accbd0e5aef9992dfc6981bb77ed0b5f3d444c3bc5a17c",
+      "source_ir_sha256": "bdbfa166b4d173ee9228cc4141d65af8334925243fcac603f5b3fa5f2cd5f72e",
+      "seed": 50,
+      "vis_level": 2,
+      "ir_level": 1,
+      "vis_degradations": [
+        "blur2",
+        "noise"
+      ],
+      "ir_degradations": [
+        "noise"
+      ],
+      "vis_input": "input/vis/09_v2_i1_00357D.png",
+      "ir_input": "input/ir/09_v2_i1_00357D.png",
+      "output": "output/09_v2_i1_00357D.png",
+      "vis_input_sha256": "63779a04b2dff81aa0d9eb94699b2680211f2bb5b02ddfef0113d9e702987b81",
+      "ir_input_sha256": "2348fa4f0c4025139eab424d2b9723461e32975d6666b57d9fe2f26c1865d6ed",
+      "filename_group": "D",
+      "output_sha256": "591ed17049adbb7d2d7c8a245e287e2e2267a81ab3301147ca76f597281e18e2",
+      "output_size": [
+        640,
+        480
+      ]
+    },
+    {
+      "case_id": "10",
+      "source_filename": "00032N.png",
+      "source_size": [
+        640,
+        480
+      ],
+      "source_vis_sha256": "fa9e35739d9c0ff851a907d9a4dc994a431a93b8d94ff2fbcd0df9fd6fec4b5b",
+      "source_ir_sha256": "766c36fd9817665c7d2423dc74dd2d6817ab589d7443bc15683c7ff9f17bbfbd",
+      "seed": 51,
+      "vis_level": 2,
+      "ir_level": 1,
+      "vis_degradations": [
+        "blur4",
+        "haze"
+      ],
+      "ir_degradations": [
+        "stripe_noise"
+      ],
+      "vis_input": "input/vis/10_v2_i1_00032N.png",
+      "ir_input": "input/ir/10_v2_i1_00032N.png",
+      "output": "output/10_v2_i1_00032N.png",
+      "vis_input_sha256": "4e83125717ee82c241f6b42c47e76747655976f74f5d9c434539fc6852c10a3e",
+      "ir_input_sha256": "ef12d092f2ebdc3d63651bdf7c63dc600f9b663f1b610ba3dc206b639dee16e6",
+      "filename_group": "N",
+      "output_sha256": "86451878c8916cfa10237c84e61ae0018962e75071e37eaea76b236587adb328",
+      "output_size": [
+        640,
+        480
+      ]
+    },
+    {
+      "case_id": "11",
+      "source_filename": "00337D.png",
+      "source_size": [
+        640,
+        480
+      ],
+      "source_vis_sha256": "3b8e6a4a9f83cdb20900e2431ba02cce50149c35c84e0a6ee0ef6a59d1274a39",
+      "source_ir_sha256": "49d833d64bd074f1b0002358f0c9e4c1b7e8671a11ea6fef25af6f8bef7f4061",
+      "seed": 52,
+      "vis_level": 2,
+      "ir_level": 2,
+      "vis_degradations": [
+        "blur2",
+        "rain"
+      ],
+      "ir_degradations": [
+        "noise",
+        "stripe_noise"
+      ],
+      "vis_input": "input/vis/11_v2_i2_00337D.png",
+      "ir_input": "input/ir/11_v2_i2_00337D.png",
+      "output": "output/11_v2_i2_00337D.png",
+      "vis_input_sha256": "7a29b50e2f7c5f83bd6939f17c80d4563e5145429bbd2284eb35396e972418d4",
+      "ir_input_sha256": "d38aa44ece78f61d63db1e5c3fc2debf55a670bf4c28c1aea2b031499a639b3a",
+      "filename_group": "D",
+      "output_sha256": "487e968cd031d68cc09b4dd397a2e38f93e21664cb5fa44c9ff4a217996aac7d",
+      "output_size": [
+        640,
+        480
+      ]
+    },
+    {
+      "case_id": "12",
+      "source_filename": "00730N.png",
+      "source_size": [
+        640,
+        480
+      ],
+      "source_vis_sha256": "973a76f282c96e67cb0577888306b908651aa6939a74885f83c97db0c4ef007e",
+      "source_ir_sha256": "4367fbe714691df85510e2f63186a5d8715c6972babc0ddbf88a5dc799258026",
+      "seed": 53,
+      "vis_level": 2,
+      "ir_level": 2,
+      "vis_degradations": [
+        "noise",
+        "rain"
+      ],
+      "ir_degradations": [
+        "stripe_noise",
+        "noise"
+      ],
+      "vis_input": "input/vis/12_v2_i2_00730N.png",
+      "ir_input": "input/ir/12_v2_i2_00730N.png",
+      "output": "output/12_v2_i2_00730N.png",
+      "vis_input_sha256": "aa2ea54da1c771d3554d7b6e8c4a79b558c4c10441d810572c95d024635927c6",
+      "ir_input_sha256": "e02d5ad096ee910370b773aa769ab6c5e5c2ff6d8d1253baaedf4475929451b3",
+      "filename_group": "N",
+      "output_sha256": "1e2ff18ed479d1ef21a44ff5debc7f0dde251d5bf141b2edd3736ef59ec22e4f",
+      "output_size": [
+        640,
+        480
+      ]
+    },
+    {
+      "case_id": "13",
+      "source_filename": "00233D.png",
+      "source_size": [
+        640,
+        480
+      ],
+      "source_vis_sha256": "94c590864bd35858e75b0a03afab24e83ca7424bc1795897a1cfad15983ac8f3",
+      "source_ir_sha256": "3ec9596e23be2824510701898e85f69f12d0f73c344778bcfb94e7f3d8040176",
+      "seed": 54,
+      "vis_level": 2,
+      "ir_level": 1,
+      "vis_degradations": [
+        "rain",
+        "noise"
+      ],
+      "ir_degradations": [
+        "noise"
+      ],
+      "vis_input": "input/vis/13_v2_i1_00233D.png",
+      "ir_input": "input/ir/13_v2_i1_00233D.png",
+      "output": "output/13_v2_i1_00233D.png",
+      "vis_input_sha256": "f51c7c47fccbaed76f26cfad5d1aabab718b94fb48f11dc3b89b3ba167a935d1",
+      "ir_input_sha256": "a14a71b5b2e73a3f2eb0628ebddd31d1db9e892df08b2c81c04381ed6a2a1028",
+      "filename_group": "D",
+      "output_sha256": "073c6cbca74448754e705daee1efb9cf0c83e80880991db9edfd6c9c7e558869",
+      "output_size": [
+        640,
+        480
+      ]
+    },
+    {
+      "case_id": "14",
+      "source_filename": "00862N.png",
+      "source_size": [
+        640,
+        480
+      ],
+      "source_vis_sha256": "6904a05eb92caa4b999987e714545350bd99a3c13b046f4a9bd0fb2cfbac93be",
+      "source_ir_sha256": "fb1bf592ca0f8afcf51bf75e34f70774dde8a74040d328c3dbd6599030930f54",
+      "seed": 55,
+      "vis_level": 2,
+      "ir_level": 2,
+      "vis_degradations": [
+        "haze",
+        "noise"
+      ],
+      "ir_degradations": [
+        "noise",
+        "stripe_noise"
+      ],
+      "vis_input": "input/vis/14_v2_i2_00862N.png",
+      "ir_input": "input/ir/14_v2_i2_00862N.png",
+      "output": "output/14_v2_i2_00862N.png",
+      "vis_input_sha256": "9c1613f66b1bcff87d9cc2cbdc942d5075b75902c1d45537d1f161f0694a1bf9",
+      "ir_input_sha256": "58a7834d6a73210bf143dd1d58c02de3e27c6fe1a46f9a12a98d6b3d1fc088b2",
+      "filename_group": "N",
+      "output_sha256": "942eed30688e8f99423145ef2c6d61c9533e435ad912e929bf95640abbc5faa2",
+      "output_size": [
+        640,
+        480
+      ]
+    },
+    {
+      "case_id": "15",
+      "source_filename": "00191D.png",
+      "source_size": [
+        640,
+        480
+      ],
+      "source_vis_sha256": "dc171aabb4b01500077794765732586d1449b6ba33d431e75c50f294013c7ace",
+      "source_ir_sha256": "2c6c9e92fcf50a37ce5e6a64d9794fe9010fa426be2a82671a4d00741edb540b",
+      "seed": 56,
+      "vis_level": 2,
+      "ir_level": 1,
+      "vis_degradations": [
+        "haze",
+        "rain"
+      ],
+      "ir_degradations": [
+        "stripe_noise"
+      ],
+      "vis_input": "input/vis/15_v2_i1_00191D.png",
+      "ir_input": "input/ir/15_v2_i1_00191D.png",
+      "output": "output/15_v2_i1_00191D.png",
+      "vis_input_sha256": "8393e2220b8ae9ec62bb12993f81b4b8d408c86c48b533b399df87a2cc82843b",
+      "ir_input_sha256": "b425546589f437bd3e741c42ba7fb6517a092ff0b7459b76e93e3b6832ef2679",
+      "filename_group": "D",
+      "output_sha256": "001778933c8d00dbc3a579a98b26915e36ef7fa24ab8b93303f433fbdb3e4a46",
+      "output_size": [
+        640,
+        480
+      ]
+    },
+    {
+      "case_id": "16",
+      "source_filename": "00878N.png",
+      "source_size": [
+        640,
+        480
+      ],
+      "source_vis_sha256": "8dff9f724735e9d31a31f8d3ca394f79b45409cc609abe5e6362a4dc69fb4d2d",
+      "source_ir_sha256": "fe751fed61f029c241f3958c401d660df5de52d3a8aaefc4c8540cfc258c25ca",
+      "seed": 57,
+      "vis_level": 1,
+      "ir_level": 2,
+      "vis_degradations": [
+        "noise"
+      ],
+      "ir_degradations": [
+        "stripe_noise",
+        "noise"
+      ],
+      "vis_input": "input/vis/16_v1_i2_00878N.png",
+      "ir_input": "input/ir/16_v1_i2_00878N.png",
+      "output": "output/16_v1_i2_00878N.png",
+      "vis_input_sha256": "a1db9fe1bedd16b8aa972161d99623ee74aefe455d733c2fe213f4f5d1f2c3a4",
+      "ir_input_sha256": "3bffa10f5654134032a994ddedf88f854250502d0e750976f66b4fcfe8f03339",
+      "filename_group": "N",
+      "output_sha256": "021585724f057e9d2be4ce912d8e8ead7e54495f4c585842981f631323ebd186",
+      "output_size": [
+        640,
+        480
+      ]
+    },
+    {
+      "case_id": "17",
+      "source_filename": "01583D.png",
+      "source_size": [
+        640,
+        480
+      ],
+      "source_vis_sha256": "e0e622e053f35944df2cb00b5151613e883aa166205246ad562c7f3cfcfa1534",
+      "source_ir_sha256": "cd68b93597521d977373b545bea0644a12799ddc771fc899bbc4419f4d62465f",
+      "seed": 58,
+      "vis_level": 1,
+      "ir_level": 2,
+      "vis_degradations": [
+        "rain"
+      ],
+      "ir_degradations": [
+        "noise",
+        "stripe_noise"
+      ],
+      "vis_input": "input/vis/17_v1_i2_01583D.png",
+      "ir_input": "input/ir/17_v1_i2_01583D.png",
+      "output": "output/17_v1_i2_01583D.png",
+      "vis_input_sha256": "6860584d58a6f77e8b5f9533dd1c4f8da6a67cdd183c923c879341ebd99489a6",
+      "ir_input_sha256": "6f2cfb0b409a76cd5faa85ec857f9a702df91713d7c84c2f4b2c89cb6ee9f1de",
+      "filename_group": "D",
+      "output_sha256": "435442af74211be429633d4626e10714a2e4a2ba883b0511c42a7c27be5de83d",
+      "output_size": [
+        640,
+        480
+      ]
+    },
+    {
+      "case_id": "18",
+      "source_filename": "01166N.png",
+      "source_size": [
+        640,
+        480
+      ],
+      "source_vis_sha256": "68c28d43a1287cf71c4574d9ffb26c2c6c6eadc7a0602bbacaf45aa463b52527",
+      "source_ir_sha256": "d20cdc8604f30d8c69725a52c86e71a0eb9ebae9ea2a6a9588ce17c0c4e09c50",
+      "seed": 59,
+      "vis_level": 0,
+      "ir_level": 2,
+      "vis_degradations": [],
+      "ir_degradations": [
+        "stripe_noise",
+        "noise"
+      ],
+      "vis_input": "input/vis/18_v0_i2_01166N.png",
+      "ir_input": "input/ir/18_v0_i2_01166N.png",
+      "output": "output/18_v0_i2_01166N.png",
+      "vis_input_sha256": "d53660c52ba889dc29fc4bb70eedbf9764b413ce0dd2b56e0d76e99abb73c49b",
+      "ir_input_sha256": "d7b76f0f34d897abf080984f770ba0684c36be6eba2f2dbf5ec8a213357383ef",
+      "filename_group": "N",
+      "output_sha256": "48c44a4c8635a4f760bad341ba57b23dce32f5e79e24588dca353e11b641e307",
+      "output_size": [
+        640,
+        480
+      ]
+    },
+    {
+      "case_id": "19",
+      "source_filename": "01431D.png",
+      "source_size": [
+        640,
+        480
+      ],
+      "source_vis_sha256": "f01245155ad56b55f44fe62fe611069cea1db0a001f39269ffbfe3ec2186c07e",
+      "source_ir_sha256": "dbc42e7763fcc03665cf7d11584d76110b9bd83bc1cdb2abdb97161a6062a485",
+      "seed": 60,
+      "vis_level": 2,
+      "ir_level": 0,
+      "vis_degradations": [
+        "blur4",
+        "noise"
+      ],
+      "ir_degradations": [],
+      "vis_input": "input/vis/19_v2_i0_01431D.png",
+      "ir_input": "input/ir/19_v2_i0_01431D.png",
+      "output": "output/19_v2_i0_01431D.png",
+      "vis_input_sha256": "b7ff4a166a55896108b9cb32b3cb7a92e8b29010b6a079582eba730301791fa1",
+      "ir_input_sha256": "ef9614f1f3f309ee4609e539ee3518cf1604a5e5d5ada48f68c22b4437f917bc",
+      "filename_group": "D",
+      "output_sha256": "c76215733c1be0d94fbdf2c06b5ba9119d72a7cdf9f6ce87d5a9ff6b2e166a8a",
+      "output_size": [
+        640,
+        480
+      ]
+    },
+    {
+      "case_id": "20",
+      "source_filename": "01266N.png",
+      "source_size": [
+        640,
+        480
+      ],
+      "source_vis_sha256": "d2805d9ec5fbccf9deb4c456ce4e7d2ed48e875436b2882a15f51422dfd233b5",
+      "source_ir_sha256": "c791615299cf31b09ff791fc6142a5c438ed243ebe30fbc6c2b5e0f0b7af1b3f",
+      "seed": 61,
+      "vis_level": 0,
+      "ir_level": 0,
+      "vis_degradations": [],
+      "ir_degradations": [],
+      "vis_input": "input/vis/20_v0_i0_01266N.png",
+      "ir_input": "input/ir/20_v0_i0_01266N.png",
+      "output": "output/20_v0_i0_01266N.png",
+      "vis_input_sha256": "d4ba13269c8c30e58213eb7c59a07148ffae7ad74fc58d002bae2675f2e8e2af",
+      "ir_input_sha256": "d544927763a089884a315f9e897b48e69dea77cf170631c2ea72df6082d8f147",
+      "filename_group": "N",
+      "output_sha256": "8e8e427b9a43e80301f7d4bf224c2823efc813ffc7d2d43a6c4934473b789e6f",
+      "output_size": [
+        640,
+        480
+      ]
+    }
+  ]
+}

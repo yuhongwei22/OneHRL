@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+outputs/
+.DS_Store
+
+# Keep model binaries and local environments outside the source repository.
+*.safetensors
+*.bin
+*.pt
+*.pth
+.env
+.env.*
+.pytest_cache/
+.mypy_cache/
+.venv-*/
