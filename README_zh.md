@@ -2,12 +2,13 @@
 
 # Hybrid Reinforcement Learning for One-step Degraded Infrared and Visible Image Fusion
 
-**NeurIPS 2026 · Spotlight**
+**Preprint · 2026**
 
-[Hongwei Yu](https://yuhongwei22.github.io/)<sup>*</sup>, Daoqing Zha<sup>*</sup>, Yancheng Bai, Jiawei Li, Lei Sun, Xiangxiang Chu<br>
-<sup>*</sup> 共同贡献
+[Hongwei Yu](https://yuhongwei22.github.io/)<sup>1,2,*</sup>, Daoqing Zha<sup>1,*</sup>, Jiawei Li<sup>1,†</sup>, Yancheng Bai<sup>2,†,‡</sup>, Lei Sun<sup>2</sup>, Xiangxiang Chu<sup>2</sup><br>
+<sup>1</sup> University of Science and Technology Beijing &nbsp; <sup>2</sup> DreamX Team, Alibaba Group<br>
+<sup>*</sup> 共同贡献 &nbsp; <sup>†</sup> 通讯作者 &nbsp; <sup>‡</sup> 项目负责人
 
-[📄 论文](https://onehrl-research-1017.cuddlyrose11.chatgpt.site/assets/onehrl-paper.pdf) · [🌐 项目主页](https://onehrl-research-1017.cuddlyrose11.chatgpt.site/) · [🇬🇧 English](README.md)
+📄 论文（即将发布） · 🌐 项目主页（即将发布） · [💻 代码](https://github.com/yuhongwei22/OneHRL) · [🇬🇧 English](README.md)
 
 [方法](#method) · [效果](#results) · [环境准备](#getting-started) · [推理](#inference) · [引用](#citation)
 
@@ -17,7 +18,7 @@
 
 ## 🔥 News
 
-- 🎉 论文被 **NeurIPS 2026** 接收为 **Spotlight**。
+- 🚀 **OneHRL** 推理代码与模型权重已发布。
 
 <a id="method"></a>
 ## 🧠 方法概览
@@ -48,7 +49,7 @@
 Python **3.10**、PyTorch **2.5.0**、CUDA **12.1**、Diffusers **0.35.1**。
 
 ```bash
-git clone https://github.com/Echo-Serein/OneHRL.git
+git clone https://github.com/yuhongwei22/OneHRL.git
 cd OneHRL
 conda env create -f environment.yml
 conda activate onehrl
@@ -89,13 +90,13 @@ python infer.py --dataset m3fd \
 ## 📚 引用
 
 ```bibtex
-@inproceedings{yu2026onehrl,
-  title     = {Hybrid Reinforcement Learning for One-step Degraded
-               Infrared and Visible Image Fusion},
-  author    = {Yu, Hongwei and Zha, Daoqing and Bai, Yancheng and
-               Li, Jiawei and Sun, Lei and Chu, Xiangxiang},
-  booktitle = {Advances in Neural Information Processing Systems},
-  year      = {2026}
+@article{yu2026onehrl,
+  title   = {Hybrid Reinforcement Learning for One-step Degraded
+             Infrared and Visible Image Fusion},
+  author  = {Yu, Hongwei and Zha, Daoqing and Li, Jiawei and
+             Bai, Yancheng and Sun, Lei and Chu, Xiangxiang},
+  journal = {arXiv preprint},
+  year    = {2026}
 }
 ```
 
