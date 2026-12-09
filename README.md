@@ -4,10 +4,11 @@
 
 **NeurIPS 2026 · Spotlight**
 
-[Hongwei Yu](https://yuhongwei22.github.io/)<sup>*</sup>, Daoqing Zha<sup>*</sup>, Yancheng Bai, Jiawei Li, Lei Sun, Xiangxiang Chu<br>
-<sup>*</sup> Equal contribution
+[Hongwei Yu](https://yuhongwei22.github.io/)<sup>1,2,*</sup>, Daoqing Zha<sup>1,*</sup>, Jiawei Li<sup>1,†</sup>, Yancheng Bai<sup>2,†,‡</sup>, Lei Sun<sup>2</sup>, Xiangxiang Chu<sup>2</sup><br>
+<sup>1</sup> University of Science and Technology Beijing &nbsp; <sup>2</sup> Amap, Alibaba Group<br>
+<sup>*</sup> Equal contribution &nbsp; <sup>†</sup> Corresponding authors &nbsp; <sup>‡</sup> Project lead
 
-[📄 Paper](https://onehrl-research-1017.cuddlyrose11.chatgpt.site/assets/onehrl-paper.pdf) · [🌐 Project Page](https://onehrl-research-1017.cuddlyrose11.chatgpt.site/) · [🇨🇳 中文](README_zh.md)
+[📄 Paper](https://arxiv.org/abs/2611.33857) · [🌐 Project Page](https://yuhongwei22.github.io/onehrl-site/) · [🪧 NeurIPS Poster](https://neurips.cc/virtual/2026/poster/148710) · [💻 Code](https://github.com/yuhongwei22/OneHRL) · [🇨🇳 中文](README_zh.md)
 
 [Method](#method) · [Results](#results) · [Getting Started](#getting-started) · [Inference](#inference) · [Citation](#citation)
 
@@ -18,6 +19,7 @@
 ## 🔥 News
 
 - 🎉 Our paper has been accepted to **NeurIPS 2026** as a **Spotlight**.
+- 🚀 Inference code and checkpoints for **OneHRL** are released.
 
 <a id="method"></a>
 ## 🧠 Method Overview
@@ -48,7 +50,7 @@ One-step distillation transfers diffusion restoration priors into an efficient f
 Python **3.10**, PyTorch **2.5.0**, CUDA **12.1**, and Diffusers **0.35.1**.
 
 ```bash
-git clone https://github.com/Echo-Serein/OneHRL.git
+git clone https://github.com/yuhongwei22/OneHRL.git
 cd OneHRL
 conda env create -f environment.yml
 conda activate onehrl
@@ -92,8 +94,8 @@ python infer.py --dataset m3fd \
 @inproceedings{yu2026onehrl,
   title     = {Hybrid Reinforcement Learning for One-step Degraded
                Infrared and Visible Image Fusion},
-  author    = {Yu, Hongwei and Zha, Daoqing and Bai, Yancheng and
-               Li, Jiawei and Sun, Lei and Chu, Xiangxiang},
+  author    = {Yu, Hongwei and Zha, Daoqing and Li, Jiawei and
+               Bai, Yancheng and Sun, Lei and Chu, Xiangxiang},
   booktitle = {Advances in Neural Information Processing Systems},
   year      = {2026}
 }
