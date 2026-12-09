@@ -14,3 +14,11 @@ outputs/
 .pytest_cache/
 .mypy_cache/
 .venv-*/
+
+# Editor, notebook, and run leftovers
+*.egg-info/
+.ipynb_checkpoints/
+.idea/
+.vscode/
+*.log
+*.swp

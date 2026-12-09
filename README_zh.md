@@ -60,6 +60,25 @@ conda activate onehrl
 
 按照[权重准备说明](checkpoints/README.md)准备 MSRS 和 M3FD 模型。
 
+### 目录结构
+
+```text
+OneHRL/
+├── infer.py                  # 推理入口
+├── make_degraded_images.py   # 退化图像生成（见 docs/DEGRADATIONS.md）
+├── pipeline_onehrl.py        # OneHRLPipeline（Diffusers）
+├── image_io.py               # VIS/IR 成对文件读取
+├── models/                   # OneHRL 网络与 FeatureFusionBlock
+├── degradation/              # 退化算子
+├── checkpoints/              # 模型配置，权重放在这里
+├── demo/                     # MSRS / M3FD 示例输入与结果
+├── docs/                     # 退化、验证与致谢说明
+├── tests/                    # 回归测试
+├── requirements/             # 退化依赖与锁定的完整依赖
+├── requirements.txt
+└── environment.yml
+```
+
 <a id="inference"></a>
 ## ⚙️ Inference
 
@@ -103,7 +122,7 @@ python infer.py --dataset m3fd \
 
 ## 🙏 致谢
 
-感谢 [X2Edit](https://github.com/OPPO-Mente-Lab/X2Edit)、[Diffusers](https://github.com/huggingface/diffusers) 和 [Qwen-Image-Edit](https://huggingface.co/Qwen/Qwen-Image-Edit) 的工作。组件来源见 [ACKNOWLEDGMENTS.md](ACKNOWLEDGMENTS.md)。
+感谢 [X2Edit](https://github.com/OPPO-Mente-Lab/X2Edit)、[Diffusers](https://github.com/huggingface/diffusers) 和 [Qwen-Image-Edit](https://huggingface.co/Qwen/Qwen-Image-Edit) 的工作。组件来源见 [docs/ACKNOWLEDGMENTS.md](docs/ACKNOWLEDGMENTS.md)。
 
 ## 📄 许可
 
