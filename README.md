@@ -60,6 +60,25 @@ conda activate onehrl
 
 Prepare the MSRS and M3FD checkpoints following the [checkpoint preparation guide](checkpoints/README.md).
 
+### Repository Structure
+
+```text
+OneHRL/
+├── infer.py                  # inference CLI
+├── make_degraded_images.py   # degraded-input generator (docs/DEGRADATIONS.md)
+├── pipeline_onehrl.py        # OneHRLPipeline (Diffusers)
+├── image_io.py               # paired VIS/IR file handling
+├── models/                   # OneHRL network and FeatureFusionBlock
+├── degradation/              # degradation operators
+├── checkpoints/              # model configs; weights are placed here
+├── demo/                     # bundled MSRS / M3FD examples and outputs
+├── docs/                     # degradation, validation, and acknowledgment notes
+├── tests/                    # regression tests
+├── requirements/             # degradation-only and locked dependency lists
+├── requirements.txt
+└── environment.yml
+```
+
 <a id="inference"></a>
 ## ⚙️ Inference
 
@@ -103,7 +122,7 @@ python infer.py --dataset m3fd \
 
 ## 🙏 Acknowledgements
 
-We thank [X2Edit](https://github.com/OPPO-Mente-Lab/X2Edit), [Diffusers](https://github.com/huggingface/diffusers), and [Qwen-Image-Edit](https://huggingface.co/Qwen/Qwen-Image-Edit) for their work. See [ACKNOWLEDGMENTS.md](ACKNOWLEDGMENTS.md) for the component sources.
+We thank [X2Edit](https://github.com/OPPO-Mente-Lab/X2Edit), [Diffusers](https://github.com/huggingface/diffusers), and [Qwen-Image-Edit](https://huggingface.co/Qwen/Qwen-Image-Edit) for their work. See [docs/ACKNOWLEDGMENTS.md](docs/ACKNOWLEDGMENTS.md) for the component sources.
 
 ## 📄 License
 

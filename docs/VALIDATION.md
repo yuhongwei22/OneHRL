@@ -1,10 +1,10 @@
 # Release validation
 
-> Scope: the historical sections below describe validation of the complete prepared server bundle, including binary weights. The Git repository excludes those weights. The private [checkpoint setup guide](checkpoints/README.md), added during documentation preparation, intentionally records the server location; the earlier private-path check predates that guide. Runtime code resolves its default checkpoints relative to the source directory.
+> Scope: the historical sections below describe validation of the complete prepared server bundle, including binary weights. The Git repository excludes those weights. The private [checkpoint setup guide](../checkpoints/README.md), added during documentation preparation, intentionally records the server location; the earlier private-path check predates that guide. Runtime code resolves its default checkpoints relative to the source directory.
 
 ## Environment
 
-Validation used Linux, Python 3.10.14, NVIDIA A800 80 GB, and NVIDIA driver 535.179. A new Python virtual environment was created with system site-packages disabled. Dependencies were installed from `requirements.txt`; the resulting full package snapshot is preserved in `requirements-lock.txt`.
+Validation used Linux, Python 3.10.14, NVIDIA A800 80 GB, and NVIDIA driver 535.179. A new Python virtual environment was created with system site-packages disabled. Dependencies were installed from `requirements.txt`; the resulting full package snapshot is preserved in `requirements/lock.txt`.
 
 | Direct dependency | Verified version |
 | --- | --- |
@@ -53,7 +53,7 @@ The included six regression tests cover:
 
 The tests passed in the original reference environment and in the clean inference environment. CLI checks also confirmed that invalid dimensions and missing pairs are rejected before loading a model.
 
-A second independent environment was installed using only `requirements-degradation.txt`, without PyTorch. The six regression tests passed there as well. The complete dependency lock passed a pip installation dry run, and the Conda configuration was parsed and checked against this lock. The release directory was also checked for invalid Python syntax, private absolute server paths, symlinks, and incomplete checkpoint manifests; all checks passed.
+A second independent environment was installed using only `requirements/degradation.txt`, without PyTorch. The six regression tests passed there as well. The complete dependency lock passed a pip installation dry run, and the Conda configuration was parsed and checked against this lock. The release directory was also checked for invalid Python syntax, private absolute server paths, symlinks, and incomplete checkpoint manifests; all checks passed.
 
 The full original datasets and the original baseline implementation are not included. The bundled demo examples and outputs are documented below.
 
