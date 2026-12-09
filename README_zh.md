@@ -5,7 +5,7 @@
 **NeurIPS 2026 · Spotlight**
 
 [Hongwei Yu](https://yuhongwei22.github.io/)<sup>1,2,*</sup>, Daoqing Zha<sup>1,*</sup>, Jiawei Li<sup>1,†</sup>, Yancheng Bai<sup>2,†,‡</sup>, Lei Sun<sup>2</sup>, Xiangxiang Chu<sup>2</sup><br>
-<sup>1</sup> University of Science and Technology Beijing &nbsp; <sup>2</sup> DreamX Team, Alibaba Group<br>
+<sup>1</sup> University of Science and Technology Beijing &nbsp; <sup>2</sup> Amap, Alibaba Group<br>
 <sup>*</sup> 共同贡献 &nbsp; <sup>†</sup> 通讯作者 &nbsp; <sup>‡</sup> 项目负责人
 
 [📄 论文](https://arxiv.org/abs/2611.33857) · [🌐 项目主页](https://yuhongwei22.github.io/onehrl-site/) · [🪧 NeurIPS 海报](https://neurips.cc/virtual/2026/poster/148710) · [💻 代码](https://github.com/yuhongwei22/OneHRL) · [🇬🇧 English](README.md)
