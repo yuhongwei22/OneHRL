@@ -1,6 +1,13 @@
 # Checkpoint Preparation
 
-Place the MSRS and M3FD model files in the following directories:
+Download the MSRS and M3FD weights from [Hugging Face](https://huggingface.co/EchoSerein/OneHRL). From the repository root:
+
+```bash
+pip install -U huggingface_hub
+hf download EchoSerein/OneHRL --include "*/OneHRL/*" --local-dir checkpoints
+```
+
+The files are placed in the following directories, which `infer.py` uses by default:
 
 ```text
 checkpoints/

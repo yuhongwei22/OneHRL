@@ -8,7 +8,7 @@
 <sup>1</sup> University of Science and Technology Beijing &nbsp; <sup>2</sup> Amap, Alibaba Group<br>
 <sup>*</sup> 共同贡献 &nbsp; <sup>†</sup> 通讯作者 &nbsp; <sup>‡</sup> 项目负责人
 
-[📄 论文](https://arxiv.org/abs/2611.33857) · [🌐 项目主页](https://yuhongwei22.github.io/onehrl-site/) · [🪧 NeurIPS 海报](https://neurips.cc/virtual/2026/poster/148710) · [💻 代码](https://github.com/yuhongwei22/OneHRL) · [🇬🇧 English](README.md)
+[📄 论文](https://arxiv.org/abs/2611.33857) · [🌐 项目主页](https://yuhongwei22.github.io/onehrl-site/) · [🪧 NeurIPS 海报](https://neurips.cc/virtual/2026/poster/148710) · [🤗 模型](https://huggingface.co/EchoSerein/OneHRL) · [🇬🇧 English](README.md)
 
 [方法](#method) · [效果](#results) · [环境准备](#getting-started) · [推理](#inference) · [引用](#citation)
 
@@ -58,7 +58,14 @@ conda activate onehrl
 
 ### 权重准备
 
-按照[权重准备说明](checkpoints/README.md)准备 MSRS 和 M3FD 模型。
+从 [Hugging Face](https://huggingface.co/EchoSerein/OneHRL) 下载 MSRS 和 M3FD 权重到 `checkpoints/`：
+
+```bash
+pip install -U huggingface_hub
+hf download EchoSerein/OneHRL --include "*/OneHRL/*" --local-dir checkpoints
+```
+
+下载后得到 `checkpoints/MSRS/OneHRL/` 和 `checkpoints/M3FD/OneHRL/`，即 `infer.py` 的默认路径。文件结构和自定义路径见[权重准备说明](checkpoints/README.md)。
 
 ### 目录结构
 
