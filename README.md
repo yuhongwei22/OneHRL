@@ -8,7 +8,7 @@
 <sup>1</sup> University of Science and Technology Beijing &nbsp; <sup>2</sup> Amap, Alibaba Group<br>
 <sup>*</sup> Equal contribution &nbsp; <sup>†</sup> Corresponding authors &nbsp; <sup>‡</sup> Project lead
 
-[📄 Paper](https://arxiv.org/abs/2611.33857) · [🌐 Project Page](https://yuhongwei22.github.io/onehrl-site/) · [🪧 NeurIPS Poster](https://neurips.cc/virtual/2026/poster/148710) · [💻 Code](https://github.com/yuhongwei22/OneHRL) · [🇨🇳 中文](README_zh.md)
+[📄 Paper](https://arxiv.org/abs/2611.33857) · [🌐 Project Page](https://yuhongwei22.github.io/onehrl-site/) · [🪧 NeurIPS Poster](https://neurips.cc/virtual/2026/poster/148710) · [🤗 Model](https://huggingface.co/EchoSerein/OneHRL) · [🇨🇳 中文](README_zh.md)
 
 [Method](#method) · [Results](#results) · [Getting Started](#getting-started) · [Inference](#inference) · [Citation](#citation)
 
@@ -58,7 +58,14 @@ conda activate onehrl
 
 ### Checkpoint Preparation
 
-Prepare the MSRS and M3FD checkpoints following the [checkpoint preparation guide](checkpoints/README.md).
+Download the MSRS and M3FD checkpoints from [Hugging Face](https://huggingface.co/EchoSerein/OneHRL) into `checkpoints/`:
+
+```bash
+pip install -U huggingface_hub
+hf download EchoSerein/OneHRL --include "*/OneHRL/*" --local-dir checkpoints
+```
+
+This creates `checkpoints/MSRS/OneHRL/` and `checkpoints/M3FD/OneHRL/`, the default paths used by `infer.py`. See the [checkpoint preparation guide](checkpoints/README.md) for the file layout and custom locations.
 
 ### Repository Structure
 
