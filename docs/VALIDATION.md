@@ -25,7 +25,7 @@ Validation used Linux, Python 3.10.14, NVIDIA A800 80 GB, and NVIDIA driver 535.
 
 ## Checkpoint integrity and inference equivalence
 
-Every original checkpoint copy was verified against its source using SHA-256. Source and destination files have distinct inodes. Class and module naming metadata was subsequently updated for OneHRL. The manifest records the release-file digest in `sha256` and the original digest in `source_sha256`; binary weight files are unchanged. The loaded VAE, fusion block, and transformer state dictionaries exactly match their checkpoint tensor names and shapes for both datasets.
+Every original checkpoint copy was verified against its source using SHA-256. Source and destination files have distinct inodes. Class and module naming metadata was subsequently updated for OneHRL. The manifest records each release-file digest in `sha256`; binary weight files are unchanged. The loaded VAE, fusion block, and transformer state dictionaries exactly match their checkpoint tensor names and shapes for both datasets.
 
 The original and release pipelines were run on the same CUDA device, in FP32, using identical inputs and output dimensions. Output tensors were compared after postprocessing and before image encoding:
 
